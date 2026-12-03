@@ -1,4 +1,4 @@
-const CACHE_PREFIX = 'viewport-fit-cover-';
+const CACHE_PREFIX = 'viewport-fit-cover:';
 const CACHE_NAME = `${CACHE_PREFIX}v1`;
 const ASSETS_TO_CACHE = [
   './',
