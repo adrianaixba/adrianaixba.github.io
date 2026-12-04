@@ -28,6 +28,25 @@
       font-family: system-ui, -apple-system, sans-serif;
     }
 
+    .fixed-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background-color: navy;
+      color: white;
+      text-align: center;
+      font-size: 20px;
+      padding: 15px 0;
+      border-bottom: 5px solid gold;
+    }
+
+    .content {
+      padding-top: 80px;
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+
     .pink-footer {
       position: fixed;
       left: 25%;
@@ -41,10 +60,13 @@
 </head>
 
 <body>
-  <p>Test page for viewport-fit=cover without any safe-area-inset CSS env() variables</p>
-  <h2>
-    Uses viewport-fit=cover (No Safe Area Insets)
-  </h2>
+  <div class="fixed-header">Fixed Header (No Top Safe Area Inset)</div>
+  <div class="content">
+    <p>Test page for viewport-fit=cover without any safe-area-inset CSS env() variables</p>
+    <h2>
+      Uses viewport-fit=cover (No Safe Area Insets)
+    </h2>
+  </div>
   <div class="pink-footer">Footer</div>
   <script>
     if ('serviceWorker' in navigator) {
